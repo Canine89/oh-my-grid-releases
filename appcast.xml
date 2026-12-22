@@ -6,24 +6,34 @@
     <description>oh-my-grid updates</description>
     <language>en</language>
     <item>
-      <title>1.14.2</title>
-      <pubDate>토, 14 11월 2026 02:23:31 +0000</pubDate>
-      <sparkle:version>38</sparkle:version>
-      <sparkle:shortVersionString>1.14.2</sparkle:shortVersionString>
+      <title>1.15.0</title>
+      <pubDate>화, 22 12월 2026 02:13:03 +0000</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>1.15.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description xml:lang="en"><![CDATA[<h2>oh-my-grid 1.14.2</h2>
+      <description xml:lang="en"><![CDATA[<h2>oh-my-grid 1.15.0</h2>
 <ul>
-<li><b>Improved edge snapping across multiple displays.</b> Shared borders between displays still let you drag windows across freely, and holding at the border briefly snaps to that half of the display. Fixed snapping dropping out at the far right and bottom edges of secondary displays.</li>
-<li><b>Cleaner placement for size-constrained and fixed-size windows.</b> Instead of failing when a grid selection is narrower than an app’s minimum size, windows now align cleanly within the selected area and stay inside the screen without spilling onto adjacent displays.</li>
-<li>Fixed missed window lookups during fast drags and restored sizes in Chromium and Electron apps.</li>
+<li><b>A new look and feel for the grid.</b> The grid ripples out from the pointer and nearby cells light up softly. The selection stretches elastically as you cross cells, and windows settle into place when you let go. Keyboard and edge snapping move the same way.</li>
+<li><b>Arrange windows right from the menu bar.</b> Open the menu to find a miniature of your screen. Drag across its cells or click a layout to place the front window, with a live preview on the real screen while you choose.</li>
+<li><b>Restore (⌃⌥⌫).</b> Put a window back to the position and size it had before you snapped it, even after several snaps.</li>
+<li><b>Repeat a shortcut to change the size.</b> Press the same half or quarter shortcut again to step through ½, ⅔ and ⅓. This is on by default; turn it off with “Repeat to Change Size” in Settings → Shortcuts.</li>
+<li><b>Send a window to the next display (⌃⌥⌘→).</b> It keeps the same share of the screen.</li>
+<li><b>Redesigned settings.</b> Try your grid by dragging across a live preview, and pick one of six accent colors and your character in the new Appearance tab.</li>
+<li>Light trackpad haptics as you cross cells or snap to an edge (Force Touch trackpads; can be turned off).</li>
+<li>The getting-started guide now shows the gesture as a moving demo. New animations respect Reduce Motion.</li>
 </ul>]]></description>
-      <description xml:lang="ko"><![CDATA[<h2>oh-my-grid 1.14.2</h2>
+      <description xml:lang="ko"><![CDATA[<h2>oh-my-grid 1.15.0</h2>
 <ul>
-<li><b>멀티 모니터 가장자리 절반 스냅을 개선했습니다.</b> 두 모니터가 맞닿은 경계는 창을 옆 모니터로 옮길 때는 걸리지 않고, 경계에 잠시 멈추면 해당 모니터의 절반 스냅이 켜집니다. 보조 모니터 오른쪽·아래 끝까지 커서를 밀었을 때 스냅이 풀리던 문제도 수정했습니다.</li>
-<li><b>최소·최대 크기가 있는 앱과 고정 크기 창도 깔끔하게 배치됩니다.</b> 좁은 그리드 칸에 넣을 때 크기 제한 안내 대신 앱이 허용하는 크기로 선택 영역과 화면 경계 안에 맞춰 정렬되어 옆 모니터로 삐져나가지 않습니다.</li>
-<li>빠르게 창을 끌거나 Chromium·Electron 계열 앱을 배치할 때 창을 놓치거나 이전 크기로 되돌아가던 문제를 수정했습니다.</li>
+<li><b>그리드가 새 모습과 움직임을 갖췄습니다.</b> 그리드가 커서에서 물결처럼 펼쳐지고, 커서 주변 칸이 은은하게 밝아집니다. 선택 블록은 칸을 넘을 때 탄력 있게 늘어나고, 놓으면 창이 자리에 착 앉습니다. 키보드·가장자리 스냅에도 같은 움직임이 적용됩니다.</li>
+<li><b>메뉴 막대에서 바로 배치할 수 있습니다.</b> 메뉴를 열면 축소판 화면이 나옵니다. 칸을 끌거나 레이아웃을 누르면 맨 앞 창이 들어가고, 고르는 동안 실제 화면에 들어갈 자리가 미리 보입니다.</li>
+<li><b>되돌리기를 추가했습니다(⌃⌥⌫).</b> 창을 여러 번 옮겼어도 배치하기 전 자리와 크기로 돌아갑니다.</li>
+<li><b>같은 단축키를 반복해 크기를 바꿉니다.</b> 절반·사분면 단축키를 한 번 더 누르면 ½ → ⅔ → ⅓ 순서로 바뀝니다. 기본으로 켜져 있으며 설정 → 단축키의 "반복해서 크기 바꾸기"에서 끌 수 있습니다.</li>
+<li><b>창을 다음 모니터로 보낼 수 있습니다(⌃⌥⌘→).</b> 화면에서 차지하던 비율을 유지합니다.</li>
+<li><b>설정 창을 새로 디자인했습니다.</b> 그리드 탭에서 칸을 직접 끌어 볼 수 있고, 새 모양 탭에서 강조 색 6가지와 캐릭터를 고를 수 있습니다.</li>
+<li>트랙패드에서 칸을 넘거나 가장자리에 붙을 때 가벼운 햅틱이 울립니다(Force Touch 트랙패드, 설정에서 끌 수 있음).</li>
+<li>시작 가이드에 제스처를 그대로 보여 주는 움직이는 데모를 넣었습니다. 새 애니메이션은 동작 줄이기 설정을 따릅니다.</li>
 </ul>]]></description>
-      <enclosure url="https://github.com/Canine89/oh-my-grid-releases/releases/download/v1.14.2/oh-my-grid-1.14.2.zip" type="application/octet-stream" sparkle:edSignature="tPizboLOY51xjjKImPtRvGWPNC6M7KSv5rmOaxihFf4P+yn6ergQ5oUOFGiAFwU9WOnfwd7YEX+dlTh0PFoIAA==" length="8239418" />
+      <enclosure url="https://github.com/Canine89/oh-my-grid-releases/releases/download/v1.15.0/oh-my-grid-1.15.0.zip" type="application/octet-stream" sparkle:edSignature="Ri9IZrpDtCXWIy7sH5E3FuYhjbKmQ/HaTURgjC3YuRZYIPRI5X6w1X3xQEq8wC9MqivrcMjbitk8zNHdQ2QpBg==" length="8592745" />
     </item>
   </channel>
 </rss>
